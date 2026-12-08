@@ -39,7 +39,3 @@ Discover → Understand → Experiment → Validate → Architect → Innovate �
 DataCraft is a continuous learning journey. Topics will be researched, implemented and documented as my knowledge evolves.
 
 This repository will grow alongside the DataCraft YouTube channel.
-
-## Disclaimer
-
-Independent educational content. Experiments use public or synthetic datasets. All views are my own.# DataCraft
